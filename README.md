@@ -5,7 +5,7 @@
   # Alurin
 
   <p align="center">
-    <strong>Platform operasional bisnis — kelola proses kerja lebih cepat dan rapi dalam satu tempat.</strong>
+    <strong>Platform operasional bisnis - kelola proses kerja lebih cepat dan rapi dalam satu tempat.</strong>
   </p>
 
   <p align="center">
